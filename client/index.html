@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F766E">
+  <title>Dijital Nabız</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tüm ekranlar bu kutunun içine app.js tarafından çizilir -->
+  <main id="ekran"></main>
+  <!-- Ortak parçalar önce, sonra her rolün ekranları -->
+  <script src="ortak.js"></script>
+  <script src="calisan.js"></script>
+  <script src="hekim.js"></script>
+  <script src="ik.js"></script>
+  <script src="yonetim.js"></script>
+  <script>baslat();</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "Dijital Nabız",
+  "short_name": "Dijital Nabız",
+  "description": "Sağlık çalışanları için riskli temas ve bağışıklama takibi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0F766E",
+  "lang": "tr"
+}
