@@ -4,7 +4,7 @@
 
 Web tabanlıdır: telefon, tablet ve bilgisayarda tarayıcıdan açılır, kurulum gerektirmez.
 
-> Proje geliştirme aşamasındadır. Bu depo; sistem mimarisini, ekran tasarımlarını ve geliştirilecek kodu içerecektir.
+> İlk çalışan sürüm: dört arayüz (çalışan, hekim, İK, yönetim), sunucu ve 47 senaryoluk otomatik test bu depodadır. Proje geliştirilmeye devam etmektedir.
 > Turkcell Yarının Teknoloji Liderleri yarışması · Sağlık, Eğitim ve Erişilebilir Yaşam Teknolojileri teması
 
 ---
